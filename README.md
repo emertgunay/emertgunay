@@ -1,16 +1,24 @@
-## Hi there 👋
+# Ensar Mert Günay
 
-<!--
-**emertgunay/emertgunay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technology Research · Blockchain & Web3 · Ecosystem Growth**
 
-Here are some ideas to get you started:
+I work at the intersection of emerging technology, research, and ecosystem development. My focus is on understanding new technologies, communicating complex ideas clearly, and connecting products with the communities that use them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus areas
+
+- Blockchain infrastructure and decentralized ecosystems
+- Technology research and technical communication
+- Content strategy and ecosystem growth
+- Open-source learning and experimentation
+
+## Selected repositories
+
+| Repository | Overview |
+| --- | --- |
+| [Britan](https://github.com/emertgunay/britan) | TypeScript project |
+| [NomadFlow](https://github.com/emertgunay/NomadFlow) | Project exploring opportunities in emerging markets |
+| [Blockchain Roadmap](https://github.com/itublockchain/blockchain-roadmap) | Blockchain learning resources by ITU Blockchain |
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/ensarmertgunay/) · [X / Twitter](https://x.com/0xemert)

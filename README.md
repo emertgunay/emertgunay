@@ -1,20 +1,33 @@
-# Ensar Mert Günay
+<div align="center">
 
-**Technology Research · Blockchain & Web3 · Ecosystem Growth**
+<h1>Ensar Mert Günay</h1>
 
-I work at the intersection of emerging technology, research, and ecosystem development. My focus is on understanding new technologies, communicating complex ideas clearly, and connecting products with the communities that use them.
+<p><strong>Researcher &nbsp;·&nbsp; Technology Enthusiast &nbsp;·&nbsp; Ecosystem Growth</strong></p>
 
-## Focus areas
+<p>Exploring emerging technologies, making complex ideas accessible,<br>and connecting technology with people.</p>
 
-- Blockchain infrastructure and decentralized ecosystems
-- Technology research and technical communication
-- Content strategy and ecosystem growth
-- Open-source learning and experimentation
+<a href="https://www.linkedin.com/in/ensarmertgunay/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+&nbsp;
+<a href="https://x.com/0xemert"><img alt="X" src="https://img.shields.io/badge/Follow_on_X-171717?style=for-the-badge&logo=x&logoColor=white"></a>
 
-## Open-source resources
+</div>
 
-[Blockchain Roadmap](https://github.com/itublockchain/blockchain-roadmap) — Blockchain learning resources by ITU Blockchain.
+---
 
-## Connect
+### What I focus on
 
-[LinkedIn](https://www.linkedin.com/in/ensarmertgunay/) · [X / Twitter](https://x.com/0xemert)
+| Research & Technology | Blockchain & Web3 |
+| :--- | :--- |
+| Exploring emerging technologies and the ideas shaping digital products. | Understanding decentralized infrastructure, protocols, and ecosystems. |
+| **Content & Communication** | **Growth & Community** |
+| Making technical concepts clear and accessible through research and content. | Connecting products, people, and communities to support adoption. |
+
+### Open-source & learning
+
+[**Blockchain Roadmap**](https://github.com/itublockchain/blockchain-roadmap) — A learning resource for the blockchain ecosystem by ITU Blockchain.
+
+---
+
+<div align="center">
+<sub>Technology is worth exploring when it creates real value.</sub>
+</div>

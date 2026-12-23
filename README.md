@@ -11,13 +11,9 @@ I work at the intersection of emerging technology, research, and ecosystem devel
 - Content strategy and ecosystem growth
 - Open-source learning and experimentation
 
-## Selected repositories
+## Open-source resources
 
-| Repository | Overview |
-| --- | --- |
-| [Britan](https://github.com/emertgunay/britan) | TypeScript project |
-| [NomadFlow](https://github.com/emertgunay/NomadFlow) | Project exploring opportunities in emerging markets |
-| [Blockchain Roadmap](https://github.com/itublockchain/blockchain-roadmap) | Blockchain learning resources by ITU Blockchain |
+[Blockchain Roadmap](https://github.com/itublockchain/blockchain-roadmap) — Blockchain learning resources by ITU Blockchain.
 
 ## Connect
 

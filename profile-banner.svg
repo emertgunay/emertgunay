@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ensar Mert Günay</title>
+  <desc id="desc">Technology research, blockchain and ecosystem growth. A deep navy abstract network graphic.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#17294A"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#5868C9" stop-opacity=".35"/><stop offset="1" stop-color="#5868C9" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="1200" height="320" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .pulse { animation: pulse 4s ease-in-out infinite; transform-origin: 950px 160px; }
+    @keyframes pulse { 0%,100% { opacity: .55; transform: scale(.95); } 50% { opacity: 1; transform: scale(1.08); } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle cx="1000" cy="160" r="280" fill="url(#glow)"/>
+    <g fill="none" stroke="#8CA7DC" stroke-opacity=".16"><circle cx="950" cy="160" r="70"/><circle cx="950" cy="160" r="117"/><circle cx="950" cy="160" r="165"/><path d="M755 160H1145M950 -30V350M814 24L1086 296M1086 24L814 296"/></g>
+    <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity=".65"><path d="M834 160L890 100L950 160L1066 160L1011 219L950 160L890 220L834 160M890 100L1011 101L1066 160M1011 101L1011 219"/></g>
+    <g fill="#9EB3EC"><circle cx="834" cy="160" r="4"/><circle cx="890" cy="100" r="5"/><circle cx="890" cy="220" r="4"/><circle cx="1011" cy="101" r="4"/><circle cx="1011" cy="219" r="5"/><circle cx="1066" cy="160" r="4"/></g>
+    <circle class="pulse" cx="950" cy="160" r="30" fill="none" stroke="#67E8F9" stroke-opacity=".65" stroke-width="2"/>
+    <circle cx="950" cy="160" r="12" fill="url(#accent)"/>
+    <rect x="64" y="58" width="56" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="64" y="98" fill="#B1C2E6" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600" letter-spacing="3">RESEARCH / TECHNOLOGY / COMMUNITY</text>
+    <text x="64" y="170" fill="#F3F7FF" font-family="Arial,Helvetica,sans-serif" font-size="59" font-weight="700" letter-spacing="-2">Ensar Mert Günay</text>
+    <text x="67" y="219" fill="#C4D1E9" font-family="Arial,Helvetica,sans-serif" font-size="25">Connecting technology, ideas and people.</text>
+    <path d="M67 257H730" stroke="#9EB3EC" stroke-opacity=".28"/>
+    <text x="67" y="285" fill="#90A7D4" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="1.5">TECHNOLOGY RESEARCH  ·  BLOCKCHAIN  ·  ECOSYSTEM GROWTH</text>
+  </g>
+</svg>
